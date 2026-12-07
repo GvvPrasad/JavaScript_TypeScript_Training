@@ -1,0 +1,2 @@
+Run JavaScript with node file.js. Files that use import and export should end in .mjs.
+Run TypeScript by checking and compiling with npx tsc file.ts and then node file.js. To only check types, use npx tsc --noEmit --strict file.ts.

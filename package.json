@@ -1,0 +1,24 @@
+{
+  "name": "javascript_typescript_training",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GvvPrasad/JavaScript_TypeScript_Training.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/GvvPrasad/JavaScript_TypeScript_Training/issues"
+  },
+  "homepage": "https://github.com/GvvPrasad/JavaScript_TypeScript_Training#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
